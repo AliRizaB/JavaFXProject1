@@ -45,7 +45,7 @@ public class ProductController {
                 productSupplier.getText(),
                 productPrice.getText(), event);
 
-        if (checkId(productId.getText(), event) && valuesCorrect) {
+        if (valuesCorrect && checkId(productId.getText(), event) ) {
             Product product = new Product(Integer.parseInt(productId.getText()), productName.getText(), productSupplier.getText(), Float.parseFloat(productPrice.getText()));
             int res = DB_CONNECT.createProduct(product);
             if (res > 0) {

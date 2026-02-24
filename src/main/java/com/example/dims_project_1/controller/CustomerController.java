@@ -47,7 +47,7 @@ public class CustomerController {
                 customerAddress.getText(),
                 customerTel.getText(),
                 event);
-        if(checkId(customerId.getText(), event) && valuesCorrect) {
+        if( valuesCorrect && checkId(customerId.getText(), event) ) {
             Customer customer = new Customer(
                     Integer.parseInt(customerId.getText()),
                     customerName.getText(),

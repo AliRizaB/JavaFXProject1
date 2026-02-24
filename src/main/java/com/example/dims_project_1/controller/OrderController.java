@@ -231,7 +231,7 @@ public class OrderController {
             alert.showAndWait();
             return false;
         }
-        if (!checkState(statusSelector) && !checkState(productSelector) && !checkState(customerSelector)) {
+        if (!checkState(statusSelector) || !checkState(productSelector) || !checkState(customerSelector)) {
             return false;
         }
         return true;
